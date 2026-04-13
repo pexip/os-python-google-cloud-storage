@@ -1,5 +1,5 @@
 Source: python-google-cloud-storage
-Section: unknown
+Section: python
 Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
 Rules-Requires-Root: no
@@ -8,8 +8,14 @@ Build-Depends:
  dh-sequence-python3,
  python3-setuptools,
  python3-all,
+ python3-google-api-core,
+ python3-google-auth,
+ python3-google-cloud-core,
+ python3-google-crc32c,
+ python3-google-resumable-media,
+ python3-requests,
 Standards-Version: 4.7.2
-Homepage: <insert the upstream URL, if relevant>
+Homepage: https://github.com/googleapis/python-storage
 Vcs-Browser: https://github.com/pexip/os-python-google-cloud-storage
 Vcs-Git: https://github.com/pexip/os-python-google-cloud-storage.git
 
@@ -18,10 +24,12 @@ Architecture: all
 Depends:
  ${python3:Depends},
  ${misc:Depends},
-Suggests:
- python-python-google-cloud-storage-doc,
-Description: <insert up to 60 chars description> (Python 3)
- <Insert long description, indented with spaces.>
+Description: Module to handle Google Cloud Storage interactions
+ Google Cloud Storage is a managed service for storing unstructured data.
+ Cloud Storage allows world-wide storage and retrieval of any amount of data at
+ any time. You can use Cloud Storage for a range of scenarios including serving
+ website content, storing data for archival and disaster recovery, or
+ distributing large data objects to users via direct download.
  .
  This package installs the library for Python 3.
 
